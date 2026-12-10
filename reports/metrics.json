@@ -1,0 +1,13 @@
+{
+  "n_alerts_test": 6000,
+  "escalation_rate": 0.0477,
+  "roc_auc": 0.9303,
+  "pr_auc": 0.5064,
+  "baseline_logreg_roc_auc": 0.9022,
+  "baseline_logreg_pr_auc": 0.4403,
+  "target_recall": 0.95,
+  "threshold": 0.0201,
+  "achieved_recall": 0.951,
+  "alerts_deprioritised_share": 0.7243,
+  "escalations_missed": 14
+}
